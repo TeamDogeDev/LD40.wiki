@@ -19,7 +19,7 @@
 
 * Floating islands
 * The more you have, the worse it is
-   (ähnlich One level, but constantly changing) Das Game glitcht immer mehr, oder hat immer mehr Lag und bleibt(nur optisch) hängen
+   * (ähnlich One level, but constantly changing) Das Game glitcht immer mehr, oder hat immer mehr Lag und bleibt(nur optisch) hängen
 * A single resource
 * Limited space
 * Expanding
@@ -30,9 +30,9 @@
 * Start with nothing
 * You control the scenario, not the character (Das wäre Lemmings)
 * One level, but constantly changing
-   Das Level ändert sich nach einem Countdown und glitcht kapuut und ändert sich
+   * Das Level ändert sich nach einem Countdown und glitcht kapuut und ändert sich
 * Death is useful
-   Verändern der Map durch Tod, dadurch Rätsel lösen. (Lemmings hinterlassen bei Tod ein Stück Brücke oder so)
+   * Verändern der Map durch Tod, dadurch Rätsel lösen. (Lemmings hinterlassen bei Tod ein Stück Brücke oder so)
 * One minute
 * Into the unknown
 * Everything is connected
