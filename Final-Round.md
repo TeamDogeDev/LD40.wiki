@@ -42,4 +42,5 @@
    * Alle anderen
    * Siehe "The more you have, the worse it is" & "A single resource" (Die Resource ist Zeit)
 * Into the unknown
+   * Screen ist Schwarz und man sieht nur sehr wenig(siehe A Link To Tee Past: Geheimgang am Anfang)
 * Everything is connected
