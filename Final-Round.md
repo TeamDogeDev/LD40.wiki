@@ -19,15 +19,16 @@
 
 * Floating islands
 * The more you have, the worse it is
-   * (ähnlich One level, but constantly changing) Das Game glitcht immer mehr, oder hat immer mehr Lag und bleibt(nur optisch) hängen
+   * (ähnlich "One level, but constantly changing") Das Game glitcht immer mehr, oder hat immer mehr Lag und bleibt(nur optisch) hängen
 * A single resource
 * Limited space
 * Expanding
 * You are not the main character
+   * Siehe "You control the scenario, not the character"
 * Tiny machines
 * Only three colors
 * Broken world
-   * Siehe One level, but constantly changing & The more you have, the worse it is
+   * Siehe "One level, but constantly changing" & "The more you have, the worse it is"
 * Start with nothing
 * You control the scenario, not the character 
    * (Das wäre Lemmings)
