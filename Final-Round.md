@@ -21,12 +21,14 @@
 * The more you have, the worse it is
    * (ähnlich "One level, but constantly changing") Das Game glitcht immer mehr, oder hat immer mehr Lag und bleibt(nur optisch) hängen
 * A single resource
+   * Siehe "The more you have, the worse it is"
 * Limited space
 * Expanding
 * You are not the main character
    * Siehe "You control the scenario, not the character"
 * Tiny machines
 * Only three colors
+   * Alle anderen
 * Broken world
    * Siehe "One level, but constantly changing" & "The more you have, the worse it is"
 * Start with nothing
@@ -37,5 +39,7 @@
 * Death is useful
    * Verändern der Map durch Tod, dadurch Rätsel lösen. (Lemmings hinterlassen bei Tod ein Stück Brücke oder so)
 * One minute
+   * Alle anderen
+   * Siehe "The more you have, the worse it is" & "A single resource" (Die Resource ist Zeit)
 * Into the unknown
 * Everything is connected
