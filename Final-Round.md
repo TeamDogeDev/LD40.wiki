@@ -28,7 +28,8 @@
 * Only three colors
 * Broken world
 * Start with nothing
-* You control the scenario, not the character (Das wäre Lemmings)
+* You control the scenario, not the character 
+   * (Das wäre Lemmings)
 * One level, but constantly changing
    * Das Level ändert sich nach einem Countdown und glitcht kapuut und ändert sich
 * Death is useful
